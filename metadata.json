@@ -1,0 +1,8 @@
+
+{
+  "name": "AthletixAI - Sports Talent Democratizer",
+  "description": "A cutting-edge AI platform that assesses sports talent through video and image analysis, providing professional-grade scouting insights to athletes everywhere.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
